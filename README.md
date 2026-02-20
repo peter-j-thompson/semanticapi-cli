@@ -3,7 +3,7 @@
 Query 700+ APIs with natural language from your terminal. Zero dependencies.
 
 ```bash
-pip install semanticapi
+pip install semanticapi-cli
 ```
 
 ## Quick Start
